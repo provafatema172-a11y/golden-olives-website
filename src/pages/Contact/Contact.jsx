@@ -13,7 +13,7 @@ function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      // পোর্ট নম্বর 5000 থেকে পরিবর্তন করে 5005 করা হয়েছে
+      // পোর্ট নম্বর 5000 থেকে পরিবর্তন করে 5005 করা হয়েছে
       const response = await axios.post("http://localhost:5005/api/contact", formData);
       alert("✅ " + response.data.message);
       setFormData({ name: "", email: "", message: "" });
@@ -99,7 +99,7 @@ function Contact() {
           border-top: 1px solid #333; 
           display: grid; 
           grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-          gap: 50px; 
+          gap: 40px; 
         }
       `}</style>
 
@@ -138,13 +138,23 @@ function Contact() {
 
         <footer className="footer-dark">
           <div>
-            <h3 style={{color:"#C5A059"}}>Food Paradise</h3>
-            <p style={{color:"#888"}}>Redefining the art of dining.</p>
+            <h3 style={{ color: "#C5A059" }}>Food Paradise</h3>
+            <p style={{ color: "#aaa", marginTop: '15px' }}>Experience the finest cuisine with exceptional service. We serve freshness on every plate.</p>
           </div>
           <div>
-            <h3 style={{color:"#C5A059"}}>Links</h3>
-            <Link to="/" style={{display:'block', color:'#888', textDecoration:'none', marginTop:'10px'}}>Home</Link>
-            <Link to="/menu" style={{display:'block', color:'#888', textDecoration:'none', marginTop:'10px'}}>Menu</Link>
+            <h3 style={{ color: "#C5A059" }}>Quick Links</h3>
+            <Link to="/" style={{ display: "block", color: "#aaa", textDecoration: "none", marginBottom: "8px" }}>Home</Link>
+            <Link to="/menu" style={{ display: "block", color: "#aaa", textDecoration: "none", marginBottom: "8px" }}>Menu</Link>
+            <Link to="/reservation" style={{ display: "block", color: "#aaa", textDecoration: "none", marginBottom: "8px" }}>Reservation</Link>
+            <Link to="/about" style={{ display: "block", color: "#aaa", textDecoration: "none", marginBottom: "8px" }}>About</Link>
+            <Link to="/contact" style={{ display: "block", color: "#aaa", textDecoration: "none" }}>Contact Us</Link>
+          </div>
+          <div>
+            <h3 style={{ color: "#C5A059" }}>Contact Info</h3>
+            <p style={{ margin: "0 0 10px 0", color: "#aaa" }}>Baishawpukur, CDA Road, G-block<br />Chittagong, Bangladesh</p>
+            <p style={{ margin: "0 0 10px 0", color: "#aaa" }}>Phone: 019089808078</p>
+            <p style={{ margin: "0 0 10px 0", color: "#aaa" }}>Owner: Fatema Sultana</p>
+            <p style={{ margin: "0", color: "#ffffff", fontWeight: "bold" }}>ID: C123456789</p>
           </div>
         </footer>
       </div>

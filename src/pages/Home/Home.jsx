@@ -84,7 +84,7 @@ function Home() {
           <p style={{ margin: "0 0 10px 0" }}>Baishawpukur, CDA Road, G-block<br />Chittagong, Bangladesh</p>
           <p style={{ margin: "0 0 10px 0" }}>Phone: 019089808078</p>
           <p style={{ margin: "0 0 10px 0" }}>Owner: Fatema Sultana</p>
-          <p style={{ margin: "0", color: "#ffffff", fontWeight: "bold" }}>ID: C221301</p>
+          <p style={{ margin: "0", color: "#ffffff", fontWeight: "bold" }}>ID: C123456789</p>
         </div>
       </footer>
     </div>
